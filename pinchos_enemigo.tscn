@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://dbe1ithpm2dx5"]
+
+[ext_resource type="Texture2D" uid="uid://dth7o2y3ie143" path="res://pinchosv2.png" id="1_jqtm4"]
+[ext_resource type="Script" uid="uid://cwdg7hjfqoa01" path="res://pinchos_enemigo.gd" id="2_vpjt0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jqtm4"]
+size = Vector2(1124.96, 144)
+
+[node name="Sprite2D" type="Sprite2D"]
+position = Vector2(3, 1)
+scale = Vector2(0.0924479, 0.0833333)
+texture = ExtResource("1_jqtm4")
+script = ExtResource("2_vpjt0")
+
+[node name="Area2D" type="Area2D" parent="." groups=["hazard"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(10.8169, 144)
+shape = SubResource("RectangleShape2D_jqtm4")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

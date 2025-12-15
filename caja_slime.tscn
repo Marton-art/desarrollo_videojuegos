@@ -1,0 +1,103 @@
+[gd_scene load_steps=16 format=3 uid="uid://dsha2cs6o8phj"]
+
+[ext_resource type="Texture2D" uid="uid://dvicmf3ntw1h2" path="res://Assets/brackeys_platformer_assets/sprites/slime_purple.png" id="1_3fm1w"]
+[ext_resource type="Script" uid="uid://dlbgawa4npqyg" path="res://caja_slime.gd" id="1_vajj7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vajj7"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_txuxr"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_071k4"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6iabi"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1u2hq"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jrrwu"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_makwe"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xjfaj"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ltni0"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(0, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ccv1i"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(24, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ocqkw"]
+atlas = ExtResource("1_3fm1w")
+region = Rect2(72, 48, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ogjxv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vajj7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_txuxr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_071k4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6iabi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1u2hq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jrrwu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_makwe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xjfaj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ltni0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ccv1i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ocqkw")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ccur"]
+size = Vector2(15.5, 14)
+
+[node name="caja_slime" type="RigidBody2D"]
+script = ExtResource("1_vajj7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ogjxv")
+frame_progress = 0.329518
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.25, 5)
+shape = SubResource("RectangleShape2D_6ccur")

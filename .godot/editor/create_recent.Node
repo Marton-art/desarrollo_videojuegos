@@ -1,0 +1,14 @@
+CollisionShape2D
+Area2D
+Sprite2D
+Label
+Timer
+Camera2D
+TileMapLayer
+PinJoint2D
+Marker2D
+RayCast2D
+Node2D
+AnimatedSprite2D
+RigidBody2D
+CharacterBody2D
